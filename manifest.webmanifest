@@ -1,0 +1,16 @@
+{
+  "name": "SureNest CRM",
+  "short_name": "SureNest CRM",
+  "description": "Original SureNest CRM for property leads and pipeline stages.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#0a4d34",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"},
+    {"src": "https://surenest.github.io/surenest-logo-official.jpg", "sizes": "192x192", "type": "image/jpeg", "purpose": "any"},
+    {"src": "https://surenest.github.io/surenest-logo-official.jpg", "sizes": "512x512", "type": "image/jpeg", "purpose": "any maskable"}
+  ]
+}
